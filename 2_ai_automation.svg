@@ -1,0 +1,74 @@
+<svg width="680" height="480" viewBox="0 0 680 480" xmlns="http://www.w3.org/2000/svg" role="img">
+<title>AI automation illustration</title>
+<desc>A flat illustration showing a central gear connected to workflow nodes, on a transparent background.</desc>
+
+<circle cx="90" cy="90" r="26" fill="#c7d2fe" opacity="0.6"/>
+<circle cx="600" cy="110" r="18" fill="#a5b4fc" opacity="0.6"/>
+<circle cx="580" cy="410" r="28" fill="#c7d2fe" opacity="0.5"/>
+<circle cx="65" cy="390" r="16" fill="#a5b4fc" opacity="0.6"/>
+
+<g transform="translate(340,220)">
+<g id="bigGear">
+<circle r="80" fill="#ffffff" stroke="#c7d2fe" stroke-width="2"/>
+<g stroke="#818cf8" stroke-width="14">
+<line x1="0" y1="-95" x2="0" y2="-75"/>
+<line x1="0" y1="95" x2="0" y2="75"/>
+<line x1="-95" y1="0" x2="-75" y2="0"/>
+<line x1="95" y1="0" x2="75" y2="0"/>
+<line x1="67" y1="-67" x2="53" y2="-53"/>
+<line x1="-67" y1="-67" x2="-53" y2="-53"/>
+<line x1="67" y1="67" x2="53" y2="53"/>
+<line x1="-67" y1="67" x2="-53" y2="53"/>
+</g>
+<circle r="55" fill="#6366f1"/>
+<circle r="18" fill="#ffffff"/>
+</g>
+</g>
+
+<g transform="translate(215,290)">
+<circle r="38" fill="#ffffff" stroke="#c7d2fe" stroke-width="1.5"/>
+<g stroke="#a5b4fc" stroke-width="8">
+<line x1="0" y1="-46" x2="0" y2="-38"/>
+<line x1="0" y1="46" x2="0" y2="38"/>
+<line x1="-46" y1="0" x2="-38" y2="0"/>
+<line x1="46" y1="0" x2="38" y2="0"/>
+</g>
+<circle r="24" fill="#6366f1"/>
+<circle r="9" fill="#ffffff"/>
+</g>
+
+<line x1="253" y1="270" x2="285" y2="245" stroke="#818cf8" stroke-width="2" stroke-dasharray="4 4" opacity="0.6"/>
+
+<g stroke="#818cf8" stroke-width="4" stroke-linecap="round" fill="none">
+<path d="M340 300 L340 340 L260 340 L260 380"/>
+</g>
+<circle cx="260" cy="388" r="7" fill="#6366f1"/>
+<rect x="215" y="395" width="90" height="55" rx="12" fill="#ffffff" stroke="#c7d2fe" stroke-width="1.5"/>
+<rect x="230" y="412" width="60" height="8" rx="4" fill="#a5b4fc"/>
+<rect x="230" y="428" width="40" height="8" rx="4" fill="#c7d2fe"/>
+
+<g stroke="#818cf8" stroke-width="4" stroke-linecap="round" fill="none">
+<path d="M420 220 L470 220 L470 150"/>
+</g>
+<circle cx="470" cy="142" r="7" fill="#6366f1"/>
+<rect x="415" y="80" width="110" height="65" rx="12" fill="#ffffff" stroke="#c7d2fe" stroke-width="1.5"/>
+<rect x="430" y="98" width="80" height="8" rx="4" fill="#a5b4fc"/>
+<rect x="430" y="114" width="55" height="8" rx="4" fill="#c7d2fe"/>
+<rect x="430" y="130" width="65" height="8" rx="4" fill="#c7d2fe"/>
+
+<g stroke="#818cf8" stroke-width="4" stroke-linecap="round" fill="none">
+<path d="M400 280 L460 340 L460 380"/>
+</g>
+<circle cx="460" cy="388" r="7" fill="#6366f1"/>
+<rect x="405" y="395" width="110" height="55" rx="12" fill="#ffffff" stroke="#c7d2fe" stroke-width="1.5"/>
+<rect x="420" y="412" width="80" height="8" rx="4" fill="#a5b4fc"/>
+<rect x="420" y="428" width="55" height="8" rx="4" fill="#c7d2fe"/>
+
+<g stroke="#818cf8" stroke-width="4" stroke-linecap="round" fill="none">
+<path d="M280 190 L215 150"/>
+</g>
+<circle cx="207" cy="145" r="7" fill="#6366f1"/>
+<rect x="105" y="115" width="105" height="60" rx="12" fill="#ffffff" stroke="#c7d2fe" stroke-width="1.5"/>
+<rect x="120" y="132" width="75" height="8" rx="4" fill="#a5b4fc"/>
+<rect x="120" y="148" width="50" height="8" rx="4" fill="#c7d2fe"/>
+</svg>

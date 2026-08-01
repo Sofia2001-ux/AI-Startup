@@ -1,0 +1,415 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lumora | AI SaaS</title>
+
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+</head>
+<body>
+
+<header>
+
+    <nav class="navbar">
+
+        <div class="logo">
+            Lumora
+        </div>
+
+        <ul class="nav-links">
+
+            <li><a href="index.html">Home</a></li>
+
+            <li><a href="services.html">Services</a></li>
+
+            <li><a href="pricing.html">Pricing</a></li>
+
+            <li><a href="portfolio.html">Portfolio</a></li>
+
+            <li><a href="blog.html">Blog</a></li>
+
+            <li><a href="contact.html">Contact</a></li>
+
+        </ul>
+
+        <div class="nav-buttons">
+
+            <button class="theme-btn">
+                <i class="fa-solid fa-moon"></i>
+            </button>
+
+            <a href="#" class="btn">
+                Get Started
+            </a>
+
+        </div>
+
+    <!-- Hamburger Button -->
+    <button class="hamburger-btn" onclick="toggleSidebar()">
+        <i class="fa-solid fa-bars"></i>
+    </button>
+
+    </nav>
+</header>
+ <div id="mobileSidebar" class="sidebar">
+         <button class="close-btn" onclick="toggleSidebar()">&times;</button>
+             <li><a href="index.html">Home</a></li>
+
+            <li><a href="services.html">Services</a></li>
+
+            <li><a href="pricing.html">Pricing</a></li>
+
+            <li><a href="portfolio.html">Portfolio</a></li>
+
+            <li><a href="blog.html">Blog</a></li>
+
+            <li><a href="contact.html">Contact</a></li>
+
+        </ul>
+        <div class="sidebar-theme">
+    <button class="theme-btn">
+        <i class="fa-solid fa-moon"></i>
+    </button>
+</div>
+
+            
+           
+            </div>
+
+<section class="hero">
+
+    <div class="hero-content">
+
+        <span class="hero-badge">
+            🚀 AI Powered SaaS Platform
+        </span>
+
+        <h1>
+            Transform Your Business with Smart AI Solutions
+        </h1>
+
+        <p>
+            Empower your business with cutting-edge AI technology that automates workflows,
+            improves productivity, and helps you make smarter decisions faster.
+        </p>
+
+        <div class="hero-buttons">
+
+            <a href="#" class="primary-btn">
+                Get Started
+            </a>
+
+            <a href="#" class="secondary-btn">
+                Learn More
+            </a>
+
+        </div>
+
+    </div>
+
+</section>
+<!-- Trusted By Section -->
+
+<section class="trusted">
+
+    <p>Trusted by innovative companies worldwide</p>
+
+    <div class="trusted-logos">
+
+        <h3>
+            <svg class="brand-icon" viewBox="0 0 24 24"><path fill="#EA4335" d="M12 5.04c1.65 0 3.13.57 4.3 1.69l3.22-3.22C17.56 1.62 14.99 1 12 1 7.35 1 3.39 3.65 1.42 7.54l3.79 2.94C6.11 7.55 8.84 5.04 12 5.04z"/><path fill="#4285F4" d="M23.49 12.27c0-.81-.07-1.59-.2-2.36H12v4.51h6.46c-.29 1.48-1.14 2.73-2.42 3.58l3.79 2.94c2.21-2.04 3.66-5.04 3.66-8.67z"/><path fill="#FBBC05" d="M5.21 14.59c-.25-.75-.39-1.55-.39-2.39s.14-1.64.39-2.39L1.42 6.87C.52 8.68 0 10.71 0 12.85s.52 4.17 1.42 5.98l3.79-3.24z"/><path fill="#34A853" d="M12 23c3.24 0 5.97-1.07 7.96-2.91l-3.79-2.94c-1.1.74-2.52 1.18-4.17 1.18-3.16 0-5.89-2.51-6.79-5.44L1.42 16.13C3.39 20.02 7.35 23 12 23z"/></svg>
+            Google
+        </h3>
+
+        <h3>
+            <svg class="brand-icon" viewBox="0 0 23 23"><path fill="#f25022" d="M0 0h11v11H0z"/><path fill="#7fba00" d="M12 0h11v11H12z"/><path fill="#01a4ef" d="M0 12h11v11H0z"/><path fill="#ffb900" d="M12 12h11v11H12z"/></svg>
+            Microsoft
+        </h3>
+
+        <h3>
+            <svg class="brand-icon" viewBox="0 0 24 24"><path fill="#10b981" d="M21.7 10.7a5.5 5.5 0 0 0-.4-4.8 5.6 5.6 0 0 0-3.6-2.8 5.6 5.6 0 0 0-5 .7l-.2.1-.2-.1a5.6 5.6 0 0 0-5-.7A5.6 5.6 0 0 0 3.7 6a5.5 5.5 0 0 0-.4 4.8 5.5 5.5 0 0 0 2.2 3.8l.2.1v.2a5.5 5.5 0 0 0 3.1 4.7 5.6 5.6 0 0 0 5 .1l.2-.1.2.1a5.6 5.6 0 0 0 5-.1 5.5 5.5 0 0 0 3.1-4.7v-.2l.2-.1a5.5 5.5 0 0 0 2.2-3.8zM12 13.5l-2.6-1.5 2.6-1.5 2.6 1.5zm-3.6-2.1L5.8 9.9a3.5 3.5 0 0 1 1-2.4 3.6 3.6 0 0 1 2.5-.5zm.5 4l-2.6-1.5a3.5 3.5 0 0 1-.3-2.6 3.6 3.6 0 0 1 1.6-2zm5.7 1.5l-2.6-1.5V12.4l2.6 1.5zm1.2-3.4l-2.6-1.5 2.6-1.5 2.6 1.5z"/></svg>
+            OpenAI
+        </h3>
+
+        <h3>
+            <svg class="brand-icon" viewBox="0 0 24 24"><path fill="#1ED760" d="M12 2C6.477 2 2 6.477 2 12s4.477 10 10 10 10-4.477 10-10S17.523 2 12 2zm4.586 14.424c-.18.295-.565.387-.86.207-2.377-1.454-5.37-1.783-8.893-1.022-.336.073-.668-.14-.74-.474-.072-.333.14-.665.473-.738 3.845-.877 7.146-.505 9.814 1.13.294.178.385.562.206.857zm1.223-2.72c-.226.367-.707.487-1.074.26-2.72-1.672-6.87-2.157-10.08-1.182-.413.125-.848-.107-.973-.52-.125-.413.108-.847.52-.972 3.67-1.114 8.243-.574 11.35 1.335.366.226.486.706.257 1.08zm.105-2.822C14.39 8.82 8.41 8.622 4.964 9.67c-.54.163-1.107-.146-1.27-.686-.164-.54.145-1.107.686-1.27 3.957-1.2 10.55-1.006 14.6 1.403.485.287.646.91.357 1.395-.287.485-.91.646-1.396.357z"/></svg>
+            Spotify
+        </h3>
+
+        <h3>
+            <svg class="brand-icon" viewBox="0 0 24 24"><path fill="#E50914" d="M5.333 0h3.556v24H5.333zM15.111 0h3.556v24h-3.556zM8.889 0l6.222 24h-3.556L5.333 0z"/></svg>
+            Netflix
+        </h3>
+
+    </div>
+
+</section>
+
+
+<!-- Features Section -->
+
+<section class="features">
+
+    <div class="section-title">
+
+        <h2>Powerful AI Features</h2>
+
+        <p>Everything you need to automate and grow your business.</p>
+
+    </div>
+
+    <div class="feature-cards">
+
+        <div class="card">
+            <i class="fa-solid fa-robot"></i>
+            <h3>AI Automation</h3>
+            <p>Automate repetitive tasks with intelligent AI workflows.</p>
+        </div>
+
+        <div class="card">
+            <i class="fa-solid fa-chart-line"></i>
+            <h3>Analytics</h3>
+            <p>Get real-time business insights through smart dashboards.</p>
+        </div>
+
+        <div class="card">
+            <i class="fa-solid fa-comments"></i>
+            <h3>AI Chatbot</h3>
+            <p>Provide instant customer support 24/7 using AI.</p>
+        </div>
+
+        <div class="card">
+            <i class="fa-solid fa-cloud"></i>
+            <h3>Cloud Storage</h3>
+            <p>Store and access your business data securely.</p>
+        </div>
+
+        <div class="card">
+            <i class="fa-solid fa-shield-halved"></i>
+            <h3>Security</h3>
+            <p>Enterprise-grade protection for your data.</p>
+        </div>
+
+        <div class="card">
+            <i class="fa-solid fa-bolt"></i>
+            <h3>Fast Performance</h3>
+            <p>Lightning-fast speed for a smooth user experience.</p>
+        </div>
+
+    </div>
+
+</section>
+<!-- How It Works -->
+
+<section class="how-it-works">
+
+    <div class="section-title">
+        <h2>How It Works</h2>
+        <p>Start using AI in just three simple steps.</p>
+    </div>
+
+    <div class="steps">
+
+        <div class="step">
+            <div class="step-number">01</div>
+            <h3>Sign Up</h3>
+            <p>Create your account and choose the perfect plan.</p>
+        </div>
+
+        <div class="step">
+            <div class="step-number">02</div>
+            <h3>Connect Your Data</h3>
+            <p>Securely integrate your data with our AI platform.</p>
+        </div>
+
+        <div class="step">
+            <div class="step-number">03</div>
+            <h3>Get AI Insights</h3>
+            <p>Receive smart recommendations and automate your workflow.</p>
+        </div>
+
+    </div>
+
+</section>
+<!-- Testimonials -->
+
+<section class="testimonials">
+
+    <div class="section-title">
+        <h2>What Our Clients Say</h2>
+        <p>Trusted by startups and businesses worldwide.</p>
+    </div>
+
+    <div class="testimonial-container">
+
+        <div class="testimonial-card">
+
+            <img src="pic 1.jpg" alt="Client">
+
+            <h3>Sarah Johnson</h3>
+
+            <span>CEO, TechNova</span>
+
+            <p>
+                Lumora transformed our workflow with AI automation.
+                Our team's productivity increased significantly.
+            </p>
+
+        </div>
+
+        <div class="testimonial-card">
+
+            <img src="pic 2.jpg" alt="Client">
+
+            <h3>David Wilson</h3>
+
+            <span>Founder, VisionX</span>
+
+            <p>
+                The AI insights helped us make better business
+                decisions in record time.
+            </p>
+
+        </div>
+
+        <div class="testimonial-card">
+
+            <img src="pic 3.jpg" alt="Client">
+
+            <h3>Emily Brown</h3>
+
+            <span>Marketing Director</span>
+
+            <p>
+                Beautiful interface, amazing support and
+                outstanding AI features.
+            </p>
+
+        </div>
+
+    </div>
+
+</section>
+<!-- FAQ Section -->
+
+<section class="faq">
+
+    <div class="section-title">
+        <h2>Frequently Asked Questions</h2>
+        <p>Find answers to the most common questions.</p>
+    </div>
+
+    <div class="faq-container">
+
+        <div class="faq-item">
+            <h3>What is Lumora AI?</h3>
+            <p>It is an AI-powered SaaS platform that helps businesses automate tasks and improve productivity.</p>
+        </div>
+
+        <div class="faq-item">
+            <h3>Is my data secure?</h3>
+            <p>Yes. We use industry-standard security practices to keep your data safe.</p>
+        </div>
+
+        <div class="faq-item">
+            <h3>Can I cancel my subscription anytime?</h3>
+            <p>Yes, you can upgrade, downgrade, or cancel your plan whenever you want.</p>
+        </div>
+
+    </div>
+
+</section>
+<section class="cta">
+
+    <h2>Ready to Transform Your Business?</h2>
+
+    <p>Start your AI journey today and unlock smarter growth.</p>
+
+    <a href="#" class="primary-btn">Get Started</a>
+
+</section>
+<!-- Footer -->
+
+<footer>
+
+    <div class="footer-container">
+
+        <div class="footer-about">
+
+            <h2>Lumora</h2>
+
+            <p>
+                Empowering businesses with AI-powered solutions to automate workflows, improve productivity, and accelerate growth.
+            </p>
+
+        </div>
+
+        <div class="footer-links">
+
+            <h3>Quick Links</h3>
+
+            <ul>
+
+                <li><a href="index.html">Home</a></li>
+
+                <li><a href="services.html">Services</a></li>
+
+                <li><a href="pricing.html">Pricing</a></li>
+
+                <li><a href="portfolio.html">Portfolio</a></li>
+
+                <li><a href="contact.html">Contact</a></li>
+
+            </ul>
+
+        </div>
+
+        
+
+        <div class="footer-contact">
+
+            <h3>Contact</h3>
+
+            <p><i class="fa-solid fa-envelope"></i> info@lumora.com</p>
+
+            <p><i class="fa-solid fa-phone"></i> +92 300 1234567</p>
+
+            <p><i class="fa-solid fa-location-dot"></i> Lahore, Pakistan</p>
+
+            <div class="social-icons">
+
+                <a href="#"><i class="fa-brands fa-github"></i></a>
+
+                <a href="#"><i class="fa-brands fa-linkedin"></i></a>
+
+                <a href="#"><i class="fa-brands fa-facebook"></i></a>
+
+                <a href="#"><i class="fa-brands fa-x-twitter"></i></a>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <div class="copyright">
+
+        <p>© 2026 Lumora. All Rights Reserved.</p>
+
+    </div>
+
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>

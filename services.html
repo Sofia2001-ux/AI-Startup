@@ -1,0 +1,413 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lumora | AI SaaS</title>
+
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+</head>
+<body>
+
+<header>
+
+    <nav class="navbar">
+
+        <div class="logo">
+            Lumora
+        </div>
+
+        <ul class="nav-links">
+
+            <li><a href="index.html">Home</a></li>
+
+            <li><a href="services.html">Services</a></li>
+
+            <li><a href="pricing.html">Pricing</a></li>
+
+            <li><a href="portfolio.html">Portfolio</a></li>
+
+            <li><a href="blog.html">Blog</a></li>
+
+            <li><a href="contact.html">Contact</a></li>
+
+        </ul>
+
+        <div class="nav-buttons">
+
+            <button class="theme-btn">
+                <i class="fa-solid fa-moon"></i>
+            </button>
+
+            <a href="#" class="btn">
+                Get Started
+            </a>
+
+        </div>
+
+    <!-- Hamburger Button -->
+    <button class="hamburger-btn" onclick="toggleSidebar()">
+        <i class="fa-solid fa-bars"></i>
+    </button>
+
+    </nav>
+</header>
+ <div id="mobileSidebar" class="sidebar">
+         <button class="close-btn" onclick="toggleSidebar()">&times;</button>
+            <ul>
+             <li><a href="index.html">Home</a></li>
+
+            <li><a href="services.html">Services</a></li>
+
+            <li><a href="pricing.html">Pricing</a></li>
+
+            <li><a href="portfolio.html">Portfolio</a></li>
+
+            <li><a href="blog.html">Blog</a></li>
+
+            <li><a href="contact.html">Contact</a></li>
+
+        </ul>
+        <div class="sidebar-theme">
+    <button class="theme-btn">
+        <i class="fa-solid fa-moon"></i>
+    </button>
+</div>
+    </div>
+   <section class="services-hero text-center">
+
+    <div class="container">
+
+        <h1 class="display-4 fw-bold">Our AI Services</h1>
+
+        <p class="lead mt-3">
+            Powerful AI solutions designed to automate your business and accelerate growth.
+        </p>
+
+    </div>
+
+</section>
+<section class="py-5">
+
+    <div class="container">
+
+        <div class="row align-items-center">
+
+            <div class="col-lg-6">
+
+                <img src="2_ai_automation.svg"
+                     class="img-fluid rounded"
+                     alt="AI Automation">
+
+            </div>
+
+            <div class="col-lg-6">
+
+                <h2>AI Automation</h2>
+
+                <p>
+                    Automate repetitive workflows with intelligent AI systems that
+                    improve productivity and reduce operational costs.
+                </p>
+
+                <ul>
+
+                    <li>Workflow Automation</li>
+
+                    <li>Time Saving</li>
+
+                    <li>24/7 Smart Processing</li>
+
+                </ul>
+
+                <a href="#" class="second-btn">
+                    Learn More
+                </a>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+<section class="py-5">
+
+    <div class="container">
+
+        <div class="row align-items-center flex-lg-row-reverse">
+
+            <div class="col-lg-6">
+
+                <img src="1_ai_chatbot_platform.svg"
+                     class="img-fluid rounded"
+                     alt="AI Chatbot">
+
+            </div>
+
+            <div class="col-lg-6">
+
+                <h2>AI Chatbot</h2>
+
+                <p>
+                    Deliver instant customer support with AI-powered chatbots that answer queries 24/7.
+                </p>
+
+                <ul>
+                    <li>24/7 Customer Support</li>
+                    <li>Human-like Conversations</li>
+                    <li>Multi-language Assistance</li>
+                </ul>
+
+                <a href="#" class="second-btn">
+                    Learn More
+                </a>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+<section class="py-5">
+
+    <div class="container">
+
+        <div class="row align-items-center">
+
+            <div class="col-lg-6">
+
+                <img src="3_ai_analytics.svg"
+                     class="img-fluid rounded"
+                     alt="AI Analytics">
+
+            </div>
+
+            <div class="col-lg-6">
+
+                <h2>AI Analytics</h2>
+
+                <p>
+                    Transform complex business data into meaningful insights with advanced AI analytics and real-time reporting.
+                </p>
+
+                <ul>
+                    <li>Real-Time Reports</li>
+                    <li>Predictive Analytics</li>
+                    <li>Business Intelligence</li>
+                </ul>
+
+                <a href="#" class="second-btn">
+                    Learn More
+                </a>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+<section class="py-5">
+
+    <div class="container">
+
+        <div class="row align-items-center flex-lg-row-reverse">
+
+            <div class="col-lg-6">
+
+                <img src="4_cloud_solutions.svg"
+                     class="img-fluid rounded"
+                     alt="Cloud Solutions">
+
+            </div>
+
+            <div class="col-lg-6">
+
+                <h2>Cloud Solutions</h2>
+
+                <p>
+                    Secure, scalable cloud infrastructure designed to keep your applications fast, reliable, and always available.
+                </p>
+
+                <ul>
+                    <li>Secure Cloud Storage</li>
+                    <li>Scalable Infrastructure</li>
+                    <li>99.9% Uptime</li>
+                </ul>
+
+                <a href="#" class="second-btn">
+                    Learn More
+                </a>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+<section class="py-5">
+
+    <div class="container">
+
+        <div class="row align-items-center">
+
+            <div class="col-lg-6">
+
+                <img src="5_cyber_security.svg"
+                     class="img-fluid rounded"
+                     alt="Cyber Security">
+
+            </div>
+
+            <div class="col-lg-6">
+
+                <h2>Cyber Security</h2>
+
+                <p>
+                    Protect your business with AI-powered security systems that detect threats and safeguard sensitive data.
+                </p>
+
+                <ul>
+                    <li>Threat Detection</li>
+                    <li>Data Protection</li>
+                    <li>24/7 Monitoring</li>
+                </ul>
+
+                <a href="#" class="second-btn">
+                    Learn More
+                </a>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+<section class="py-5">
+
+    <div class="container">
+
+        <div class="row align-items-center flex-lg-row-reverse">
+
+            <div class="col-lg-6">
+
+                <img src="6_custom_ai_development.svg"
+                     class="img-fluid rounded"
+                     alt="Custom AI Development">
+
+            </div>
+
+            <div class="col-lg-6">
+
+                <h2>Custom AI Development</h2>
+
+                <p>
+                    We build intelligent AI applications tailored to your business needs, helping you innovate faster.
+                </p>
+
+                <ul>
+                    <li>Custom AI Solutions</li>
+                    <li>API Integration</li>
+                    <li>Business Automation</li>
+                </ul>
+
+                <a href="#" class="second-btn">
+                    Learn More
+                </a>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+    <!-- Footer -->
+
+<footer>
+
+    <div class="footer-container">
+
+        <div class="footer-about">
+
+            <h2>Lumora</h2>
+
+            <p>
+                Empowering businesses with AI-powered solutions to automate workflows, improve productivity, and accelerate growth.
+            </p>
+
+        </div>
+
+        <div class="footer-links">
+
+            <h3>Quick Links</h3>
+
+            <ul>
+
+                <li><a href="index.html">Home</a></li>
+
+                <li><a href="services.html">Services</a></li>
+
+                <li><a href="pricing.html">Pricing</a></li>
+
+                <li><a href="portfolio.html">Portfolio</a></li>
+
+                <li><a href="contact.html">Contact</a></li>
+
+            </ul>
+
+        </div>
+
+       
+
+        <div class="footer-contact">
+
+            <h3>Contact</h3>
+
+            <p><i class="fa-solid fa-envelope"></i> info@lumora.com</p>
+
+            <p><i class="fa-solid fa-phone"></i> +92 300 1234567</p>
+
+            <p><i class="fa-solid fa-location-dot"></i> Lahore, Pakistan</p>
+
+            <div class="social-icons">
+
+                <a href="#"><i class="fa-brands fa-github"></i></a>
+
+                <a href="#"><i class="fa-brands fa-linkedin"></i></a>
+
+                <a href="#"><i class="fa-brands fa-facebook"></i></a>
+
+                <a href="#"><i class="fa-brands fa-x-twitter"></i></a>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <div class="copyright">
+
+        <p>© 2026 Lumora. All Rights Reserved.</p>
+
+    </div>
+
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,51 @@
+<svg width="680" height="480" viewBox="0 0 680 480" xmlns="http://www.w3.org/2000/svg" role="img">
+<title>Cloud solutions illustration</title>
+<desc>A flat illustration of a large cloud shape connected to servers, a laptop, and a mobile device, on a transparent background.</desc>
+
+<circle cx="80" cy="80" r="24" fill="#c7d2fe" opacity="0.6"/>
+<circle cx="610" cy="90" r="18" fill="#a5b4fc" opacity="0.6"/>
+<circle cx="60" cy="410" r="20" fill="#a5b4fc" opacity="0.6"/>
+<circle cx="620" cy="420" r="26" fill="#c7d2fe" opacity="0.5"/>
+
+<g transform="translate(340,160)">
+<path d="M-130 20
+ a 45 45 0 0 1 10 -89
+ a 60 60 0 0 1 116 -14
+ a 50 50 0 0 1 74 48
+ a 40 40 0 0 1 -10 79
+ z" fill="#6366f1"/>
+<path d="M-100 8
+ a 30 30 0 0 1 8 -55
+ a 40 40 0 0 1 78 -8
+ a 34 34 0 0 1 50 32
+ a 27 27 0 0 1 -6 53
+ z" fill="#ffffff" opacity="0.25"/>
+</g>
+
+<line x1="340" y1="230" x2="220" y2="300" stroke="#818cf8" stroke-width="2" stroke-dasharray="4 4" opacity="0.7"/>
+<line x1="340" y1="230" x2="460" y2="300" stroke="#818cf8" stroke-width="2" stroke-dasharray="4 4" opacity="0.7"/>
+<line x1="340" y1="230" x2="340" y2="310" stroke="#818cf8" stroke-width="2" stroke-dasharray="4 4" opacity="0.7"/>
+
+<g transform="translate(150,300)">
+<rect width="140" height="100" rx="14" fill="#ffffff" stroke="#c7d2fe" stroke-width="2"/>
+<rect x="16" y="16" width="108" height="22" rx="6" fill="#a5b4fc"/>
+<circle cx="30" cy="27" r="4" fill="#ffffff"/>
+<rect x="16" y="48" width="108" height="22" rx="6" fill="#c7d2fe"/>
+<circle cx="30" cy="59" r="4" fill="#ffffff"/>
+<rect x="16" y="80" width="70" height="10" rx="5" fill="#e0e7ff"/>
+</g>
+
+<g transform="translate(390,300)">
+<rect width="150" height="95" rx="14" fill="#ffffff" stroke="#c7d2fe" stroke-width="2"/>
+<rect x="14" y="14" width="122" height="55" rx="8" fill="#e0e7ff"/>
+<rect x="26" y="26" width="98" height="8" rx="4" fill="#a5b4fc"/>
+<rect x="26" y="42" width="70" height="8" rx="4" fill="#c7d2fe"/>
+<rect x="55" y="82" width="64" height="8" rx="4" fill="#c7d2fe"/>
+</g>
+
+<g transform="translate(305,320)">
+<rect width="70" height="120" rx="14" fill="#ffffff" stroke="#c7d2fe" stroke-width="2"/>
+<rect x="8" y="10" width="54" height="88" rx="6" fill="#e0e7ff"/>
+<circle cx="35" cy="108" r="6" fill="#a5b4fc"/>
+</g>
+</svg>

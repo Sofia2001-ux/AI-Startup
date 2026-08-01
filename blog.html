@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lumora | AI SaaS</title>
+
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+</head>
+<body>
+
+<header>
+
+    <nav class="navbar">
+
+        <div class="logo">
+            Lumora
+        </div>
+
+        <ul class="nav-links">
+
+            <li><a href="index.html">Home</a></li>
+
+            <li><a href="#services.html">Services</a></li>
+
+            <li><a href="pricing.html">Pricing</a></li>
+
+            <li><a href="portfolio.html">Portfolio</a></li>
+
+            <li><a href="blog.html">Blog</a></li>
+
+            <li><a href="contact.html">Contact</a></li>
+
+        </ul>
+
+        <div class="nav-buttons">
+
+            <button class="theme-btn">
+                <i class="fa-solid fa-moon"></i>
+            </button>
+
+            <a href="#" class="btn">
+                Get Started
+            </a>
+
+        </div>
+
+    <!-- Hamburger Button -->
+    <button class="hamburger-btn" onclick="toggleSidebar()">
+        <i class="fa-solid fa-bars"></i>
+    </button>
+
+    </nav>
+</header>
+ <div id="mobileSidebar" class="sidebar">
+         <button class="close-btn" onclick="toggleSidebar()">&times;</button>
+            <ul>
+             <li><a href="index.html">Home</a></li>
+
+            <li><a href="services.html">Services</a></li>
+
+            <li><a href="pricing.html">Pricing</a></li>
+
+            <li><a href="portfolio.html">Portfolio</a></li>
+
+            <li><a href="blog.html">Blog</a></li>
+
+            <li><a href="contact.html">Contact</a></li>
+
+        </ul>
+        <div class="sidebar-theme">
+    <button class="theme-btn">
+        <i class="fa-solid fa-moon"></i>
+    </button>
+</div>
+     </div>
+    <section class="container-blog">
+    <div class="row g-4">
+
+        <!-- Card 1 -->
+        <div class="col-lg-4 col-md-6">
+            <div class="card h-100 shadow-sm">
+                <!-- Image ki height fix ki takay teeno image ek jaisi dikhein -->
+                <img src="coding.jpg" class="card-img-top" style="height: 220px; object-fit: cover;" alt="Blog">
+                <div class="card-body d-flex flex-column">
+                    <h4>How AI is Changing Business</h4>
+                    <p>Discover how AI helps businesses automate tasks and improve productivity.</p>
+                    <!-- mt-auto button ko humesha neeche barabar rakhega -->
+                    <a href="#" class="second-btn">Read More</a>
+                </div>
+            </div>
+        </div>
+
+        <!-- Card 2 -->
+        <div class="col-lg-4 col-md-6">
+            <div class="card h-100 shadow-sm">
+                <img src="nology.jpg" class="card-img-top" style="height: 220px; object-fit: cover;" alt="Blog">
+                <div class="card-body d-flex flex-column">
+                    <h4>How AI is Changing Business</h4>
+                    <p>Discover how AI helps businesses automate tasks and improve productivity.</p>
+                    <a href="#" class="second-btn">Read More</a>
+                </div>
+            </div>
+        </div>
+
+        <!-- Card 3 -->
+        <div class="col-lg-4 col-md-6">
+            <div class="card h-100 shadow-sm">
+                <img src="tech.jpg" class="card-img-top" style="height: 220px; object-fit: cover;" alt="Blog">
+                <div class="card-body d-flex flex-column">
+                    <h4>How AI is Changing Business</h4>
+                    <p>Discover how AI helps businesses automate tasks and improve productivity.</p>
+                    <a href="#" class="second-btn">Read More</a>
+                </div>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+<section class="container py-5 text-center">
+
+    <h2>Subscribe to Our Newsletter</h2>
+
+    <input type="email" class="form-control my-3" placeholder="Enter your email">
+
+    <button class="btn btn-primary">Subscribe</button>
+
+</section>
+     <!-- Footer -->
+
+<footer>
+
+    <div class="footer-container">
+
+        <div class="footer-about">
+
+            <h2>Lumora</h2>
+
+            <p>
+                Empowering businesses with AI-powered solutions to automate workflows, improve productivity, and accelerate growth.
+            </p>
+
+        </div>
+
+        <div class="footer-links">
+
+            <h3>Quick Links</h3>
+
+            <ul>
+
+                <li><a href="index.html">Home</a></li>
+
+                <li><a href="services.html">Services</a></li>
+
+                <li><a href="pricing.html">Pricing</a></li>
+
+                <li><a href="portfolio.html">Portfolio</a></li>
+
+                <li><a href="contact.html">Contact</a></li>
+
+            </ul>
+
+        </div>
+
+        
+
+        <div class="footer-contact">
+
+            <h3>Contact</h3>
+
+            <p><i class="fa-solid fa-envelope"></i> info@lumora.com</p>
+
+            <p><i class="fa-solid fa-phone"></i> +92 300 1234567</p>
+
+            <p><i class="fa-solid fa-location-dot"></i> Lahore, Pakistan</p>
+
+            <div class="social-icons">
+
+                <a href="#"><i class="fa-brands fa-github"></i></a>
+
+                <a href="#"><i class="fa-brands fa-linkedin"></i></a>
+
+                <a href="#"><i class="fa-brands fa-facebook"></i></a>
+
+                <a href="#"><i class="fa-brands fa-x-twitter"></i></a>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <div class="copyright">
+
+        <p>© 2026 Lumora. All Rights Reserved.</p>
+
+    </div>
+
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
