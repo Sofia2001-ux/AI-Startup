@@ -1055,6 +1055,30 @@ header {
         width: 22px !important;
         height: 22px !important;
     }
+    .hero-content h1{
+        font-size: 2rem;
+        font-weight: 700;
+        line-height: 1.3;
+    }
+    .hero-content p{
+        font-size: 0.9rem;
+        font-weight: 400;
+        line-height: 1.7;
+    }
+    .hero-content{
+        padding: 0 20px;
+    }
+    .hero-content h1{
+        word-break: normal;
+        overflow-wrap: break-word;
+    }
+    .hero-buttons .primary-btn{
+        padding: 5px 8px;
+    
+    }
+    .hero-buttons .secondary-btn{
+        padding: 5px 8px;
+    }
 }
 
 
