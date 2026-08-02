@@ -1065,8 +1065,8 @@ header {
         height: 22px !important;
     }
     .hero-content h1{
-        font-size: 2rem;
-        font-weight: 700;
+        font-size: 1.5rem;
+        font-weight: 600;
         line-height: 1.3;
     }
     .hero-content p{
