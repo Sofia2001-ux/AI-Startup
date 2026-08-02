@@ -753,6 +753,15 @@ footer{
         z-index: 1000;
         display: block !important;
     }
+     .home .theme-btn{
+         position: fixed;
+        margin-right: 30px;
+        margin-top: 5px !important;
+        top: 15px;
+        right: 70px;
+        z-index: 1000;
+        display: block !important;
+    }
 
 .hamburger-btn{
     display:block;
